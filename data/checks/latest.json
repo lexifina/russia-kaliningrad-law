@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:09:21Z",
+ "generated": "2026-12-10T01:05:07Z",
  "latest": {
   "pravo-kaliningrad|russia/kaliningrad/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1395,
     "source_in_scope": 1395
    },
-   "check_id": "ru-pravo-kaliningrad-20261209T152227Z",
+   "check_id": "ru-pravo-kaliningrad-20261210T001441Z",
    "commits": null,
    "corpus": "russia/kaliningrad/acts",
    "error": null,
-   "finished": "2026-12-09T15:23:04Z",
+   "finished": "2026-12-10T00:15:19Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region39: 1395 law-type documents listed (every page read); 1395 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1395 law-type documents in block region39; newest published 2026-11-25",
    "source": "pravo-kaliningrad",
-   "started": "2026-12-09T15:22:27Z",
+   "started": "2026-12-10T00:14:41Z",
    "unexplained": 0,
    "update": {
     "parts": []
