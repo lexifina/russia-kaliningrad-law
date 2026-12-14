@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T15:07:55Z",
+ "generated": "2026-12-14T15:09:01Z",
  "latest": {
   "pravo-kaliningrad|russia/kaliningrad/acts": {
-   "attempt": 5,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-kaliningrad-20261213T150438Z",
+   "check_id": "ru-pravo-kaliningrad-20261214T150513Z",
    "commits": null,
    "corpus": "russia/kaliningrad/acts",
    "error": "RuntimeError: russia-kaliningrad-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-13T15:04:39Z",
+   "finished": "2026-12-14T15:05:15Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-kaliningrad",
-   "started": "2026-12-13T15:04:38Z",
+   "started": "2026-12-14T15:05:13Z",
    "unexplained": 0,
    "verify": null
   }
